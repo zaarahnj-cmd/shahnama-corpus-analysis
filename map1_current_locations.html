@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_65d3687b07de728422947efbc2661ea3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_65d3687b07de728422947efbc2661ea3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_65d3687b07de728422947efbc2661ea3 = L.map(
+                "map_65d3687b07de728422947efbc2661ea3",
+                {
+                    center: [40.0, 20.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 3,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_92c83c8f50469f639cace34a3f52e46d = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_92c83c8f50469f639cace34a3f52e46d.addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+            var circle_marker_87553145c671f2db0cbfd448133d3cf0 = L.circleMarker(
+                [51.5299119, -0.1276918],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.489995996796797, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_6c7d457a2a2c8a5675f739dcec6aa4d1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_19b40928a3f62aa0159aa27d4b099abf = $(`<div id="html_19b40928a3f62aa0159aa27d4b099abf" style="width: 100.0%; height: 100.0%;">     <b>The British Library</b><br>     United Kingdom<br>     <b>39</b> manuscripts     </div>`)[0];
+                popup_6c7d457a2a2c8a5675f739dcec6aa4d1.setContent(html_19b40928a3f62aa0159aa27d4b099abf);
+            
+        
+
+        circle_marker_87553145c671f2db0cbfd448133d3cf0.bindPopup(popup_6c7d457a2a2c8a5675f739dcec6aa4d1)
+        ;
+
+        
+    
+    
+            circle_marker_87553145c671f2db0cbfd448133d3cf0.bindTooltip(
+                `<div>
+                     The British Library (39)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e00841147746516389347d5dbb86d603 = L.circleMarker(
+                [46.1992351, 6.151634],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.313708498984761, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_55edd4017c2c8490037a7ba88466939a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b4e07d885468a43f61d805bfb2304f1b = $(`<div id="html_b4e07d885468a43f61d805bfb2304f1b" style="width: 100.0%; height: 100.0%;">     <b>Musée d'art et d'histoire</b><br>     Switzerland<br>     <b>32</b> manuscripts     </div>`)[0];
+                popup_55edd4017c2c8490037a7ba88466939a.setContent(html_b4e07d885468a43f61d805bfb2304f1b);
+            
+        
+
+        circle_marker_e00841147746516389347d5dbb86d603.bindPopup(popup_55edd4017c2c8490037a7ba88466939a)
+        ;
+
+        
+    
+    
+            circle_marker_e00841147746516389347d5dbb86d603.bindTooltip(
+                `<div>
+                     Musée d'art et d'histoire (32)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_60a86236df9600a9d4e205138e2fd070 = L.circleMarker(
+                [55.6842796, 12.5823849],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.135528725660043, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_b819b5f60b5caad30c97f9c3da78c90a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b19f8fd46e6bcb8c2f5156bfc1f13808 = $(`<div id="html_b19f8fd46e6bcb8c2f5156bfc1f13808" style="width: 100.0%; height: 100.0%;">     <b>The David Collection</b><br>     Denmark<br>     <b>31</b> manuscripts     </div>`)[0];
+                popup_b819b5f60b5caad30c97f9c3da78c90a.setContent(html_b19f8fd46e6bcb8c2f5156bfc1f13808);
+            
+        
+
+        circle_marker_60a86236df9600a9d4e205138e2fd070.bindPopup(popup_b819b5f60b5caad30c97f9c3da78c90a)
+        ;
+
+        
+    
+    
+            circle_marker_60a86236df9600a9d4e205138e2fd070.bindTooltip(
+                `<div>
+                     The David Collection (31)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1a33187ab9bd136471560d2b1e89c6eb = L.circleMarker(
+                [42.3394573, -71.093897],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.583005244258363, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_76b0429088fd413dcb111a9f3cdca47b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5d6ea78c841e20ab961120eb17d0760f = $(`<div id="html_5d6ea78c841e20ab961120eb17d0760f" style="width: 100.0%; height: 100.0%;">     <b>Museum of Fine Arts</b><br>     United States<br>     <b>28</b> manuscripts     </div>`)[0];
+                popup_76b0429088fd413dcb111a9f3cdca47b.setContent(html_5d6ea78c841e20ab961120eb17d0760f);
+            
+        
+
+        circle_marker_1a33187ab9bd136471560d2b1e89c6eb.bindPopup(popup_76b0429088fd413dcb111a9f3cdca47b)
+        ;
+
+        
+    
+    
+            circle_marker_1a33187ab9bd136471560d2b1e89c6eb.bindTooltip(
+                `<div>
+                     Museum of Fine Arts (28)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d94e13c9e1548f6d81f4decd6897dc21 = L.circleMarker(
+                [53.3429, -6.2675],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.392304845413264, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_0d1508bb401cbdfb96f7b5a3f31b0b16 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a3a80ad0a843ef96ab6e736ff6bbfe54 = $(`<div id="html_a3a80ad0a843ef96ab6e736ff6bbfe54" style="width: 100.0%; height: 100.0%;">     <b>The Chester Beatty Library</b><br>     Ireland<br>     <b>27</b> manuscripts     </div>`)[0];
+                popup_0d1508bb401cbdfb96f7b5a3f31b0b16.setContent(html_a3a80ad0a843ef96ab6e736ff6bbfe54);
+            
+        
+
+        circle_marker_d94e13c9e1548f6d81f4decd6897dc21.bindPopup(popup_0d1508bb401cbdfb96f7b5a3f31b0b16)
+        ;
+
+        
+    
+    
+            circle_marker_d94e13c9e1548f6d81f4decd6897dc21.bindTooltip(
+                `<div>
+                     The Chester Beatty Library (27)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_926e12acbbf813155224096476b18b67 = L.circleMarker(
+                [48.8343173, 2.3733707],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.797958971132712, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_2ae48b19a48af36bdadc26abfea776c3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_014d02b04e87ce41bdfbca9f6ea6ee1e = $(`<div id="html_014d02b04e87ce41bdfbca9f6ea6ee1e" style="width: 100.0%; height: 100.0%;">     <b>Bibliotheque Nationale de France</b><br>     France<br>     <b>24</b> manuscripts     </div>`)[0];
+                popup_2ae48b19a48af36bdadc26abfea776c3.setContent(html_014d02b04e87ce41bdfbca9f6ea6ee1e);
+            
+        
+
+        circle_marker_926e12acbbf813155224096476b18b67.bindPopup(popup_2ae48b19a48af36bdadc26abfea776c3)
+        ;
+
+        
+    
+    
+            circle_marker_926e12acbbf813155224096476b18b67.bindTooltip(
+                `<div>
+                     Bibliotheque Nationale de France (24)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4a9c2d3b325452b193c52be85758ebe4 = L.circleMarker(
+                [32.7878311, -96.8013369],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.591663046625438, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_d2b0182fd6422fcf9a5bcc43f498a66f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f6f9ee89be937b78c495fe95307e55e5 = $(`<div id="html_f6f9ee89be937b78c495fe95307e55e5" style="width: 100.0%; height: 100.0%;">     <b>Dallas Museum of Art</b><br>     United States<br>     <b>23</b> manuscripts     </div>`)[0];
+                popup_d2b0182fd6422fcf9a5bcc43f498a66f.setContent(html_f6f9ee89be937b78c495fe95307e55e5);
+            
+        
+
+        circle_marker_4a9c2d3b325452b193c52be85758ebe4.bindPopup(popup_d2b0182fd6422fcf9a5bcc43f498a66f)
+        ;
+
+        
+    
+    
+            circle_marker_4a9c2d3b325452b193c52be85758ebe4.bindTooltip(
+                `<div>
+                     Dallas Museum of Art (23)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_401f81d96b4daa40ddbbb4145e56f8c3 = L.circleMarker(
+                [47.3589183, 8.5297352],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.717797887081348, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_bbf1f7512dec4e9dfa4697a8e28e1cca = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ba8b14c403c38a13be5e99fedba44f99 = $(`<div id="html_ba8b14c403c38a13be5e99fedba44f99" style="width: 100.0%; height: 100.0%;">     <b>Museum Rietberg</b><br>     Switzerland<br>     <b>19</b> manuscripts     </div>`)[0];
+                popup_bbf1f7512dec4e9dfa4697a8e28e1cca.setContent(html_ba8b14c403c38a13be5e99fedba44f99);
+            
+        
+
+        circle_marker_401f81d96b4daa40ddbbb4145e56f8c3.bindPopup(popup_bbf1f7512dec4e9dfa4697a8e28e1cca)
+        ;
+
+        
+    
+    
+            circle_marker_401f81d96b4daa40ddbbb4145e56f8c3.bindTooltip(
+                `<div>
+                     Museum Rietberg (19)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fcda0f2aa48de2e7faad6ee58037c722 = L.circleMarker(
+                [45.504, -73.5774],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.48528137423857, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_58da91f4ded5ab089207f2964981ba0f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1d8de1e582df68e15d35183dcb0e91da = $(`<div id="html_1d8de1e582df68e15d35183dcb0e91da" style="width: 100.0%; height: 100.0%;">     <b>McGill University Library</b><br>     Canada<br>     <b>18</b> manuscripts     </div>`)[0];
+                popup_58da91f4ded5ab089207f2964981ba0f.setContent(html_1d8de1e582df68e15d35183dcb0e91da);
+            
+        
+
+        circle_marker_fcda0f2aa48de2e7faad6ee58037c722.bindPopup(popup_58da91f4ded5ab089207f2964981ba0f)
+        ;
+
+        
+    
+    
+            circle_marker_fcda0f2aa48de2e7faad6ee58037c722.bindTooltip(
+                `<div>
+                     McGill University Library (18)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5613b486ec27a3b0ef8c38d616667eb8 = L.circleMarker(
+                [52.5182229, 13.3915166],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_d81b8b7f074b43cedc3fa1160eb2afe5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8dc3b168419ad54dd606d14699ad94f4 = $(`<div id="html_8dc3b168419ad54dd606d14699ad94f4" style="width: 100.0%; height: 100.0%;">     <b>Staatsbibliothek zu Berlin</b><br>     Germany<br>     <b>16</b> manuscripts     </div>`)[0];
+                popup_d81b8b7f074b43cedc3fa1160eb2afe5.setContent(html_8dc3b168419ad54dd606d14699ad94f4);
+            
+        
+
+        circle_marker_5613b486ec27a3b0ef8c38d616667eb8.bindPopup(popup_d81b8b7f074b43cedc3fa1160eb2afe5)
+        ;
+
+        
+    
+    
+            circle_marker_5613b486ec27a3b0ef8c38d616667eb8.bindTooltip(
+                `<div>
+                     Staatsbibliothek zu Berlin (16)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_928d0c219d331985b349d3b4bdc8da04 = L.circleMarker(
+                [59.9332206, 30.3348181],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.745966692414834, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_3eb63312e0303305b182af93164d5928 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3d92e0102f3db9a93f76bdc3445c2e36 = $(`<div id="html_3d92e0102f3db9a93f76bdc3445c2e36" style="width: 100.0%; height: 100.0%;">     <b>National Library of Russia</b><br>     Russia<br>     <b>15</b> manuscripts     </div>`)[0];
+                popup_3eb63312e0303305b182af93164d5928.setContent(html_3d92e0102f3db9a93f76bdc3445c2e36);
+            
+        
+
+        circle_marker_928d0c219d331985b349d3b4bdc8da04.bindPopup(popup_3eb63312e0303305b182af93164d5928)
+        ;
+
+        
+    
+    
+            circle_marker_928d0c219d331985b349d3b4bdc8da04.bindTooltip(
+                `<div>
+                     National Library of Russia (15)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_12c351e176144883c573704a1c87a707 = L.circleMarker(
+                [43.7253016, -79.3319921],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.21110255092798, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_5f3dd202515b37102bb09562ceaa9c47 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_29ff4bf5c294b1b520fe640203d61b7c = $(`<div id="html_29ff4bf5c294b1b520fe640203d61b7c" style="width: 100.0%; height: 100.0%;">     <b>Aga Khan Museum</b><br>     Canada<br>     <b>13</b> manuscripts     </div>`)[0];
+                popup_5f3dd202515b37102bb09562ceaa9c47.setContent(html_29ff4bf5c294b1b520fe640203d61b7c);
+            
+        
+
+        circle_marker_12c351e176144883c573704a1c87a707.bindPopup(popup_5f3dd202515b37102bb09562ceaa9c47)
+        ;
+
+        
+    
+    
+            circle_marker_12c351e176144883c573704a1c87a707.bindTooltip(
+                `<div>
+                     Aga Khan Museum (13)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e8ef97eb6b5c2c5ca9a8758f5cb604cf = L.circleMarker(
+                [51.7540615, -1.2546962],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.928203230275509, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_befd15858ea9d90f72bdc663304edfa8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9e8c2271f000f315fd5b3c5ace2b5b98 = $(`<div id="html_9e8c2271f000f315fd5b3c5ace2b5b98" style="width: 100.0%; height: 100.0%;">     <b>Bodleian Library</b><br>     United Kingdom<br>     <b>12</b> manuscripts     </div>`)[0];
+                popup_befd15858ea9d90f72bdc663304edfa8.setContent(html_9e8c2271f000f315fd5b3c5ace2b5b98);
+            
+        
+
+        circle_marker_e8ef97eb6b5c2c5ca9a8758f5cb604cf.bindPopup(popup_befd15858ea9d90f72bdc663304edfa8)
+        ;
+
+        
+    
+    
+            circle_marker_e8ef97eb6b5c2c5ca9a8758f5cb604cf.bindTooltip(
+                `<div>
+                     Bodleian Library (12)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1c4cac556c0a8969369cb690c0ab118d = L.circleMarker(
+                [35.68, 51.4203],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0392b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.6332495807108, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_f9369c10f4456f9b773c0b615dad61c0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_276e9bada8b38b6f0c6b2293acacaa65 = $(`<div id="html_276e9bada8b38b6f0c6b2293acacaa65" style="width: 100.0%; height: 100.0%;">     <b>Gulistan Museum</b><br>     Iran<br>     <b>11</b> manuscripts     </div>`)[0];
+                popup_f9369c10f4456f9b773c0b615dad61c0.setContent(html_276e9bada8b38b6f0c6b2293acacaa65);
+            
+        
+
+        circle_marker_1c4cac556c0a8969369cb690c0ab118d.bindPopup(popup_f9369c10f4456f9b773c0b615dad61c0)
+        ;
+
+        
+    
+    
+            circle_marker_1c4cac556c0a8969369cb690c0ab118d.bindTooltip(
+                `<div>
+                     Gulistan Museum (11)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_32beadf8a80d48b798e068dcfdc872a6 = L.circleMarker(
+                [48.8611473, 2.3380277],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.6332495807108, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_11a5e7995b8833770dc00d42c90de02b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_093f56068c612f856e541cfea9d583eb = $(`<div id="html_093f56068c612f856e541cfea9d583eb" style="width: 100.0%; height: 100.0%;">     <b>Louvre</b><br>     France<br>     <b>11</b> manuscripts     </div>`)[0];
+                popup_11a5e7995b8833770dc00d42c90de02b.setContent(html_093f56068c612f856e541cfea9d583eb);
+            
+        
+
+        circle_marker_32beadf8a80d48b798e068dcfdc872a6.bindPopup(popup_11a5e7995b8833770dc00d42c90de02b)
+        ;
+
+        
+    
+    
+            circle_marker_32beadf8a80d48b798e068dcfdc872a6.bindTooltip(
+                `<div>
+                     Louvre (11)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_983dc2002d9464aef624959fd5ebee7e = L.circleMarker(
+                [40.0373742, -75.2149923],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.6332495807108, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_f722a822f20aff689ee6a1f4dbe61f95 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3c654387361963c62e147d6b7b197339 = $(`<div id="html_3c654387361963c62e147d6b7b197339" style="width: 100.0%; height: 100.0%;">     <b>Free Library of Philadelphia</b><br>     United States<br>     <b>11</b> manuscripts     </div>`)[0];
+                popup_f722a822f20aff689ee6a1f4dbe61f95.setContent(html_3c654387361963c62e147d6b7b197339);
+            
+        
+
+        circle_marker_983dc2002d9464aef624959fd5ebee7e.bindPopup(popup_f722a822f20aff689ee6a1f4dbe61f95)
+        ;
+
+        
+    
+    
+            circle_marker_983dc2002d9464aef624959fd5ebee7e.bindTooltip(
+                `<div>
+                     Free Library of Philadelphia (11)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a900b7a63dce7a84b78bb4630c109b9b = L.circleMarker(
+                [43.6676565, -79.3946988],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.32455532033676, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_2f0b27fc66928e2bfcdaec8f85d8f0c6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3094e0d4ef6a58249255015e6d8f8efd = $(`<div id="html_3094e0d4ef6a58249255015e6d8f8efd" style="width: 100.0%; height: 100.0%;">     <b>Royal Ontario Museum</b><br>     Canada<br>     <b>10</b> manuscripts     </div>`)[0];
+                popup_2f0b27fc66928e2bfcdaec8f85d8f0c6.setContent(html_3094e0d4ef6a58249255015e6d8f8efd);
+            
+        
+
+        circle_marker_a900b7a63dce7a84b78bb4630c109b9b.bindPopup(popup_2f0b27fc66928e2bfcdaec8f85d8f0c6)
+        ;
+
+        
+    
+    
+            circle_marker_a900b7a63dce7a84b78bb4630c109b9b.bindTooltip(
+                `<div>
+                     Royal Ontario Museum (10)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_114c6dd2719e0faae842205348a336cd = L.circleMarker(
+                [28.8126, 79.0249],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.32455532033676, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_4dbb7ab1464e99e8b5770338ce26234b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_361ad3488345d418bb6d3c9ad633855e = $(`<div id="html_361ad3488345d418bb6d3c9ad633855e" style="width: 100.0%; height: 100.0%;">     <b>Rampur Raza Library</b><br>     India<br>     <b>10</b> manuscripts     </div>`)[0];
+                popup_4dbb7ab1464e99e8b5770338ce26234b.setContent(html_361ad3488345d418bb6d3c9ad633855e);
+            
+        
+
+        circle_marker_114c6dd2719e0faae842205348a336cd.bindPopup(popup_4dbb7ab1464e99e8b5770338ce26234b)
+        ;
+
+        
+    
+    
+            circle_marker_114c6dd2719e0faae842205348a336cd.bindTooltip(
+                `<div>
+                     Rampur Raza Library (10)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_89fe842788831217f79e50a0e8053103 = L.circleMarker(
+                [52.2053, 0.1218],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.32455532033676, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_cec114c62650c6d881b7c6de41bc19e0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4635104aa2d6acf68051acbba97509f1 = $(`<div id="html_4635104aa2d6acf68051acbba97509f1" style="width: 100.0%; height: 100.0%;">     <b>University Library</b><br>     United Kingdom<br>     <b>10</b> manuscripts     </div>`)[0];
+                popup_cec114c62650c6d881b7c6de41bc19e0.setContent(html_4635104aa2d6acf68051acbba97509f1);
+            
+        
+
+        circle_marker_89fe842788831217f79e50a0e8053103.bindPopup(popup_cec114c62650c6d881b7c6de41bc19e0)
+        ;
+
+        
+    
+    
+            circle_marker_89fe842788831217f79e50a0e8053103.bindTooltip(
+                `<div>
+                     University Library (10)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ea6c11a1c28085b749f0965e16329153 = L.circleMarker(
+                [53.4822, -2.2336],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_c8e37b7f3e83bcc4ffd5b0698db7682f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8bc43411efc47e7287e9e48974826565 = $(`<div id="html_8bc43411efc47e7287e9e48974826565" style="width: 100.0%; height: 100.0%;">     <b>John Rylands University Library of Manchester</b><br>     United Kingdom<br>     <b>9</b> manuscripts     </div>`)[0];
+                popup_c8e37b7f3e83bcc4ffd5b0698db7682f.setContent(html_8bc43411efc47e7287e9e48974826565);
+            
+        
+
+        circle_marker_ea6c11a1c28085b749f0965e16329153.bindPopup(popup_c8e37b7f3e83bcc4ffd5b0698db7682f)
+        ;
+
+        
+    
+    
+            circle_marker_ea6c11a1c28085b749f0965e16329153.bindTooltip(
+                `<div>
+                     John Rylands University Library of Manchester (9)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d3d5bf7b28943b4d4bfe9eb81caecc48 = L.circleMarker(
+                [25.2828206, 51.5409166],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.291502622129181, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_c40bd4ba886c077fd078ee65306e5aa3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_277a4acf4912e9f1d4eab47e7ffcc5fa = $(`<div id="html_277a4acf4912e9f1d4eab47e7ffcc5fa" style="width: 100.0%; height: 100.0%;">     <b>Dar al-Kutub</b><br>     Qatar<br>     <b>7</b> manuscripts     </div>`)[0];
+                popup_c40bd4ba886c077fd078ee65306e5aa3.setContent(html_277a4acf4912e9f1d4eab47e7ffcc5fa);
+            
+        
+
+        circle_marker_d3d5bf7b28943b4d4bfe9eb81caecc48.bindPopup(popup_c40bd4ba886c077fd078ee65306e5aa3)
+        ;
+
+        
+    
+    
+            circle_marker_d3d5bf7b28943b4d4bfe9eb81caecc48.bindTooltip(
+                `<div>
+                     Dar al-Kutub (7)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c230303dab7f2da731e117fbda1273a8 = L.circleMarker(
+                [39.2966, -76.616],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.898979485566356, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_1976c97aa3bf44bd93415e581e0555fa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_db2bea9233c680fd562c4061a65c0022 = $(`<div id="html_db2bea9233c680fd562c4061a65c0022" style="width: 100.0%; height: 100.0%;">     <b>The Walters Art Museum</b><br>     United States<br>     <b>6</b> manuscripts     </div>`)[0];
+                popup_1976c97aa3bf44bd93415e581e0555fa.setContent(html_db2bea9233c680fd562c4061a65c0022);
+            
+        
+
+        circle_marker_c230303dab7f2da731e117fbda1273a8.bindPopup(popup_1976c97aa3bf44bd93415e581e0555fa)
+        ;
+
+        
+    
+    
+            circle_marker_c230303dab7f2da731e117fbda1273a8.bindTooltip(
+                `<div>
+                     The Walters Art Museum (6)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9f2f83261e96c723e135958165ecd73f = L.circleMarker(
+                [45.4986971, -73.5793846],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.898979485566356, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_db9669e3975dcf4767f3f191ab7147a5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2c077ffa497f21642956a1a4e044a74a = $(`<div id="html_2c077ffa497f21642956a1a4e044a74a" style="width: 100.0%; height: 100.0%;">     <b>Montreal Museum of Fine Arts</b><br>     Canada<br>     <b>6</b> manuscripts     </div>`)[0];
+                popup_db9669e3975dcf4767f3f191ab7147a5.setContent(html_2c077ffa497f21642956a1a4e044a74a);
+            
+        
+
+        circle_marker_9f2f83261e96c723e135958165ecd73f.bindPopup(popup_db9669e3975dcf4767f3f191ab7147a5)
+        ;
+
+        
+    
+    
+            circle_marker_9f2f83261e96c723e135958165ecd73f.bindTooltip(
+                `<div>
+                     Montreal Museum of Fine Arts (6)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bfd4c40bcd5a61d0985dcd2e46e972e2 = L.circleMarker(
+                [-33.8686067, 151.2174176],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.47213595499958, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_a3425acfd1e54c784f8fbea5092cfee3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_23c5a65e53d98b7c6a8065cd94eb5ab6 = $(`<div id="html_23c5a65e53d98b7c6a8065cd94eb5ab6" style="width: 100.0%; height: 100.0%;">     <b>Art Gallery of New South Wales</b><br>     Australia<br>     <b>5</b> manuscripts     </div>`)[0];
+                popup_a3425acfd1e54c784f8fbea5092cfee3.setContent(html_23c5a65e53d98b7c6a8065cd94eb5ab6);
+            
+        
+
+        circle_marker_bfd4c40bcd5a61d0985dcd2e46e972e2.bindPopup(popup_a3425acfd1e54c784f8fbea5092cfee3)
+        ;
+
+        
+    
+    
+            circle_marker_bfd4c40bcd5a61d0985dcd2e46e972e2.bindTooltip(
+                `<div>
+                     Art Gallery of New South Wales (5)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_432eafb4b6fd3fb5d111ed4752ec0b44 = L.circleMarker(
+                [52.1999301, 0.119897],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.47213595499958, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_d13c1ac2debf4cde091439c53ce41cf4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bb13798f359de3e15720d3eeca21e16c = $(`<div id="html_bb13798f359de3e15720d3eeca21e16c" style="width: 100.0%; height: 100.0%;">     <b>Fitzwilliam Museum</b><br>     United Kingdom<br>     <b>5</b> manuscripts     </div>`)[0];
+                popup_d13c1ac2debf4cde091439c53ce41cf4.setContent(html_bb13798f359de3e15720d3eeca21e16c);
+            
+        
+
+        circle_marker_432eafb4b6fd3fb5d111ed4752ec0b44.bindPopup(popup_d13c1ac2debf4cde091439c53ce41cf4)
+        ;
+
+        
+    
+    
+            circle_marker_432eafb4b6fd3fb5d111ed4752ec0b44.bindTooltip(
+                `<div>
+                     Fitzwilliam Museum (5)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_151ee9af977cf016abe4872b64bfd50a = L.circleMarker(
+                [47.4998, 19.0476],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_ea46d12de4218ac89229271b365333e6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3aa03f6c6db951feac0b7f2ba3377b61 = $(`<div id="html_3aa03f6c6db951feac0b7f2ba3377b61" style="width: 100.0%; height: 100.0%;">     <b>Library of the Hungarian Academy of Sciences</b><br>     Hungary<br>     <b>4</b> manuscripts     </div>`)[0];
+                popup_ea46d12de4218ac89229271b365333e6.setContent(html_3aa03f6c6db951feac0b7f2ba3377b61);
+            
+        
+
+        circle_marker_151ee9af977cf016abe4872b64bfd50a.bindPopup(popup_ea46d12de4218ac89229271b365333e6)
+        ;
+
+        
+    
+    
+            circle_marker_151ee9af977cf016abe4872b64bfd50a.bindTooltip(
+                `<div>
+                     Library of the Hungarian Academy of Sciences (4)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dc307812aa3d47dc75948dbc54595344 = L.circleMarker(
+                [46.2152108, 6.1805626],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_1f15a9a3ec16ef9d8ec929fe74eb7294 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b396db80eeb1fc8d0751083184f52341 = $(`<div id="html_b396db80eeb1fc8d0751083184f52341" style="width: 100.0%; height: 100.0%;">     <b>Fondation Martin Bodmer</b><br>     Switzerland<br>     <b>3</b> manuscripts     </div>`)[0];
+                popup_1f15a9a3ec16ef9d8ec929fe74eb7294.setContent(html_b396db80eeb1fc8d0751083184f52341);
+            
+        
+
+        circle_marker_dc307812aa3d47dc75948dbc54595344.bindPopup(popup_1f15a9a3ec16ef9d8ec929fe74eb7294)
+        ;
+
+        
+    
+    
+            circle_marker_dc307812aa3d47dc75948dbc54595344.bindTooltip(
+                `<div>
+                     Fondation Martin Bodmer (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_716190574243b3d5e8652978ddab985f = L.circleMarker(
+                [48.1473962, 11.5806127],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_2be11f295abb48c948dd17df134ffd89 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_017f6bf0abc27eeae74fbf8ecdee0b4b = $(`<div id="html_017f6bf0abc27eeae74fbf8ecdee0b4b" style="width: 100.0%; height: 100.0%;">     <b>Bayerische Staatsbibliothek</b><br>     Germany<br>     <b>3</b> manuscripts     </div>`)[0];
+                popup_2be11f295abb48c948dd17df134ffd89.setContent(html_017f6bf0abc27eeae74fbf8ecdee0b4b);
+            
+        
+
+        circle_marker_716190574243b3d5e8652978ddab985f.bindPopup(popup_2be11f295abb48c948dd17df134ffd89)
+        ;
+
+        
+    
+    
+            circle_marker_716190574243b3d5e8652978ddab985f.bindTooltip(
+                `<div>
+                     Bayerische Staatsbibliothek (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5559484ad7c07720ded565b3792e609e = L.circleMarker(
+                [51.7550977, -1.2556786],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_cee8fba1ae8a99522568b3d7914a4fb0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6c6b8f4bb46f9e9bc334cfd18205bcb9 = $(`<div id="html_6c6b8f4bb46f9e9bc334cfd18205bcb9" style="width: 100.0%; height: 100.0%;">     <b>Trinity College Library</b><br>     United Kingdom<br>     <b>3</b> manuscripts     </div>`)[0];
+                popup_cee8fba1ae8a99522568b3d7914a4fb0.setContent(html_6c6b8f4bb46f9e9bc334cfd18205bcb9);
+            
+        
+
+        circle_marker_5559484ad7c07720ded565b3792e609e.bindPopup(popup_cee8fba1ae8a99522568b3d7914a4fb0)
+        ;
+
+        
+    
+    
+            circle_marker_5559484ad7c07720ded565b3792e609e.bindTooltip(
+                `<div>
+                     Trinity College Library (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03b54397925389c1a10e91199c572c6c = L.circleMarker(
+                [48.205376, 16.3652818],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_03e4401671a0f3de8a65e36a50c04b88 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_61ecb43f47242aae1e0db2d8ad0c5728 = $(`<div id="html_61ecb43f47242aae1e0db2d8ad0c5728" style="width: 100.0%; height: 100.0%;">     <b>Osterreichische Nationalbibliothek</b><br>     Austria<br>     <b>3</b> manuscripts     </div>`)[0];
+                popup_03e4401671a0f3de8a65e36a50c04b88.setContent(html_61ecb43f47242aae1e0db2d8ad0c5728);
+            
+        
+
+        circle_marker_03b54397925389c1a10e91199c572c6c.bindPopup(popup_03e4401671a0f3de8a65e36a50c04b88)
+        ;
+
+        
+    
+    
+            circle_marker_03b54397925389c1a10e91199c572c6c.bindTooltip(
+                `<div>
+                     Osterreichische Nationalbibliothek (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f8057f78575d6db06fa0531dccb95f29 = L.circleMarker(
+                [3.1419, 101.6856],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_34f7062b89d594adb7d16dd4abb87453 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_22fb483b10cdfd51486a3ec70eaef871 = $(`<div id="html_22fb483b10cdfd51486a3ec70eaef871" style="width: 100.0%; height: 100.0%;">     <b>Islamic Arts Museum Malayasia</b><br>     Malaysia<br>     <b>3</b> manuscripts     </div>`)[0];
+                popup_34f7062b89d594adb7d16dd4abb87453.setContent(html_22fb483b10cdfd51486a3ec70eaef871);
+            
+        
+
+        circle_marker_f8057f78575d6db06fa0531dccb95f29.bindPopup(popup_34f7062b89d594adb7d16dd4abb87453)
+        ;
+
+        
+    
+    
+            circle_marker_f8057f78575d6db06fa0531dccb95f29.bindTooltip(
+                `<div>
+                     Islamic Arts Museum Malayasia (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_404d4efc87df125072279dcc28b47f7b = L.circleMarker(
+                [46.9429677, 7.4488696],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_f8b4a82b2fd45cc59eb4f697ae1c0ebf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8e4a41dda049d8314f7b0ddfec428960 = $(`<div id="html_8e4a41dda049d8314f7b0ddfec428960" style="width: 100.0%; height: 100.0%;">     <b>Bernisches Historisches Museum</b><br>     Switzerland<br>     <b>3</b> manuscripts     </div>`)[0];
+                popup_f8b4a82b2fd45cc59eb4f697ae1c0ebf.setContent(html_8e4a41dda049d8314f7b0ddfec428960);
+            
+        
+
+        circle_marker_404d4efc87df125072279dcc28b47f7b.bindPopup(popup_f8b4a82b2fd45cc59eb4f697ae1c0ebf)
+        ;
+
+        
+    
+    
+            circle_marker_404d4efc87df125072279dcc28b47f7b.bindTooltip(
+                `<div>
+                     Bernisches Historisches Museum (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9a910fa3ad2dd324afe1122c301d9a98 = L.circleMarker(
+                [42.0531, -87.6739],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_a07a2e9e7607bc46ef8886774946655f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_11faccb2480d2c42ab7c8c1fd779f417 = $(`<div id="html_11faccb2480d2c42ab7c8c1fd779f417" style="width: 100.0%; height: 100.0%;">     <b>Charles Deering McCormick Library of Special Collections, Northwestern University Library</b><br>     United States<br>     <b>3</b> manuscripts     </div>`)[0];
+                popup_a07a2e9e7607bc46ef8886774946655f.setContent(html_11faccb2480d2c42ab7c8c1fd779f417);
+            
+        
+
+        circle_marker_9a910fa3ad2dd324afe1122c301d9a98.bindPopup(popup_a07a2e9e7607bc46ef8886774946655f)
+        ;
+
+        
+    
+    
+            circle_marker_9a910fa3ad2dd324afe1122c301d9a98.bindTooltip(
+                `<div>
+                     Charles Deering McCormick Library of Special Collections, Northwestern University Library (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5a3ca074aecd0a8b33d5db6c5102edb8 = L.circleMarker(
+                [42.3744, -71.1144],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.464101615137754, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_bccd4137f4cc4d48b79ca55af8a4d000 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_01a0bd46a17d85aacf3b80922edb3f49 = $(`<div id="html_01a0bd46a17d85aacf3b80922edb3f49" style="width: 100.0%; height: 100.0%;">     <b>Harvard University Art Museums</b><br>     United States<br>     <b>3</b> manuscripts     </div>`)[0];
+                popup_bccd4137f4cc4d48b79ca55af8a4d000.setContent(html_01a0bd46a17d85aacf3b80922edb3f49);
+            
+        
+
+        circle_marker_5a3ca074aecd0a8b33d5db6c5102edb8.bindPopup(popup_bccd4137f4cc4d48b79ca55af8a4d000)
+        ;
+
+        
+    
+    
+            circle_marker_5a3ca074aecd0a8b33d5db6c5102edb8.bindTooltip(
+                `<div>
+                     Harvard University Art Museums (3)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_03f455070dcd87af8ef3d3a5abdee0e1 = L.circleMarker(
+                [42.2755914, -83.7398377],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.82842712474619, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_73c5030161e8a6bfeda2dd34cd8be582 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3b0d9ecebf97e74e0419ce0e66624163 = $(`<div id="html_3b0d9ecebf97e74e0419ce0e66624163" style="width: 100.0%; height: 100.0%;">     <b>University of Michigan Museum of Art</b><br>     United States<br>     <b>2</b> manuscripts     </div>`)[0];
+                popup_73c5030161e8a6bfeda2dd34cd8be582.setContent(html_3b0d9ecebf97e74e0419ce0e66624163);
+            
+        
+
+        circle_marker_03f455070dcd87af8ef3d3a5abdee0e1.bindPopup(popup_73c5030161e8a6bfeda2dd34cd8be582)
+        ;
+
+        
+    
+    
+            circle_marker_03f455070dcd87af8ef3d3a5abdee0e1.bindTooltip(
+                `<div>
+                     University of Michigan Museum of Art (2)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5f27fefece55a810ff56dd16be8bbc1d = L.circleMarker(
+                [-37.8229255, 144.9686562],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_5d0f164a71cf9924aa8b16a06693b688 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_19171c76295e92ee03ad89664f9c943f = $(`<div id="html_19171c76295e92ee03ad89664f9c943f" style="width: 100.0%; height: 100.0%;">     <b>National Gallery of Victoria</b><br>     Australia<br>     <b>1</b> manuscripts     </div>`)[0];
+                popup_5d0f164a71cf9924aa8b16a06693b688.setContent(html_19171c76295e92ee03ad89664f9c943f);
+            
+        
+
+        circle_marker_5f27fefece55a810ff56dd16be8bbc1d.bindPopup(popup_5d0f164a71cf9924aa8b16a06693b688)
+        ;
+
+        
+    
+    
+            circle_marker_5f27fefece55a810ff56dd16be8bbc1d.bindTooltip(
+                `<div>
+                     National Gallery of Victoria (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72cab4d028c4d9a2eaa3342b0807caa9 = L.circleMarker(
+                [52.4508, -1.9305],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_eb0be586e88e20ea3aca8f1a6db394fb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e1703c3fe789fee4bfbdd96d488e8208 = $(`<div id="html_e1703c3fe789fee4bfbdd96d488e8208" style="width: 100.0%; height: 100.0%;">     <b>Special Collections</b><br>     United Kingdom<br>     <b>1</b> manuscripts     </div>`)[0];
+                popup_eb0be586e88e20ea3aca8f1a6db394fb.setContent(html_e1703c3fe789fee4bfbdd96d488e8208);
+            
+        
+
+        circle_marker_72cab4d028c4d9a2eaa3342b0807caa9.bindPopup(popup_eb0be586e88e20ea3aca8f1a6db394fb)
+        ;
+
+        
+    
+    
+            circle_marker_72cab4d028c4d9a2eaa3342b0807caa9.bindTooltip(
+                `<div>
+                     Special Collections (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5087f2e99a5d14a4ebd95671d0862d77 = L.circleMarker(
+                [52.2053, 0.1218],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_a592ce81dede6299c2e80da7c03550d3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bf4fae9d9cb798dfb596e99b540bb488 = $(`<div id="html_bf4fae9d9cb798dfb596e99b540bb488" style="width: 100.0%; height: 100.0%;">     <b>Shahnama Centre</b><br>     United Kingdom<br>     <b>1</b> manuscripts     </div>`)[0];
+                popup_a592ce81dede6299c2e80da7c03550d3.setContent(html_bf4fae9d9cb798dfb596e99b540bb488);
+            
+        
+
+        circle_marker_5087f2e99a5d14a4ebd95671d0862d77.bindPopup(popup_a592ce81dede6299c2e80da7c03550d3)
+        ;
+
+        
+    
+    
+            circle_marker_5087f2e99a5d14a4ebd95671d0862d77.bindTooltip(
+                `<div>
+                     Shahnama Centre (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fc20a0e29fcda48e55818a0ddce49998 = L.circleMarker(
+                [40.1909, 44.5215],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_e9af58fa580b8eaa3a3e0ce4f3900c12 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9aa0dd35bf42acc009221adc1a0dab6d = $(`<div id="html_9aa0dd35bf42acc009221adc1a0dab6d" style="width: 100.0%; height: 100.0%;">     <b>Matenadaran Institute of Ancient Manuscripts</b><br>     Armenia<br>     <b>1</b> manuscripts     </div>`)[0];
+                popup_e9af58fa580b8eaa3a3e0ce4f3900c12.setContent(html_9aa0dd35bf42acc009221adc1a0dab6d);
+            
+        
+
+        circle_marker_fc20a0e29fcda48e55818a0ddce49998.bindPopup(popup_e9af58fa580b8eaa3a3e0ce4f3900c12)
+        ;
+
+        
+    
+    
+            circle_marker_fc20a0e29fcda48e55818a0ddce49998.bindTooltip(
+                `<div>
+                     Matenadaran Institute of Ancient Manuscripts (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7d41916b90370fae802d0b1a13c17cd4 = L.circleMarker(
+                [31.7771, 35.2059],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_73ecbda98ab8af48e0f1d0c1c415921a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_08bc5c08baf8392ffd280da1a7441a6f = $(`<div id="html_08bc5c08baf8392ffd280da1a7441a6f" style="width: 100.0%; height: 100.0%;">     <b>National Library of Israel</b><br>     Israel<br>     <b>1</b> manuscripts     </div>`)[0];
+                popup_73ecbda98ab8af48e0f1d0c1c415921a.setContent(html_08bc5c08baf8392ffd280da1a7441a6f);
+            
+        
+
+        circle_marker_7d41916b90370fae802d0b1a13c17cd4.bindPopup(popup_73ecbda98ab8af48e0f1d0c1c415921a)
+        ;
+
+        
+    
+    
+            circle_marker_7d41916b90370fae802d0b1a13c17cd4.bindTooltip(
+                `<div>
+                     National Library of Israel (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_69f444d30aa9e871ca49e93d1a0d7654 = L.circleMarker(
+                [33.9531411, -83.3782214],
+                {"bubblingMouseEvents": true, "color": "#2874a6", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2874a6", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_65d3687b07de728422947efbc2661ea3);
+        
+    
+        var popup_5f533cea09b21ecb8b0d37049a296fbd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_324d28000260a69fc689174450ab9ab7 = $(`<div id="html_324d28000260a69fc689174450ab9ab7" style="width: 100.0%; height: 100.0%;">     <b>Special Collections Library</b><br>     United States<br>     <b>1</b> manuscripts     </div>`)[0];
+                popup_5f533cea09b21ecb8b0d37049a296fbd.setContent(html_324d28000260a69fc689174450ab9ab7);
+            
+        
+
+        circle_marker_69f444d30aa9e871ca49e93d1a0d7654.bindPopup(popup_5f533cea09b21ecb8b0d37049a296fbd)
+        ;
+
+        
+    
+    
+            circle_marker_69f444d30aa9e871ca49e93d1a0d7654.bindTooltip(
+                `<div>
+                     Special Collections Library (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

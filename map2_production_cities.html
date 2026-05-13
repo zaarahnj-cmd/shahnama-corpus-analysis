@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ed484669455c3e617bba5c7722637791 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ed484669455c3e617bba5c7722637791" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ed484669455c3e617bba5c7722637791 = L.map(
+                "map_ed484669455c3e617bba5c7722637791",
+                {
+                    center: [33.0, 55.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_bbffa8567517b080d969542d2b39d810 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bbffa8567517b080d969542d2b39d810.addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+            var circle_marker_09f906d007ef5832f8c93b1d4637dc98 = L.circleMarker(
+                [29.6060218, 52.5378041],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 29.739075352467502, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_7cca24214f31b5c23d48f827fc03613a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b4d430743c4baba087b68b7b19a10124 = $(`<div id="html_b4d430743c4baba087b68b7b19a10124" style="width: 100.0%; height: 100.0%;">     <b>Shiraz</b><br>     Region: Iran<br>     <b>106</b> manuscripts produced here     </div>`)[0];
+                popup_7cca24214f31b5c23d48f827fc03613a.setContent(html_b4d430743c4baba087b68b7b19a10124);
+            
+        
+
+        circle_marker_09f906d007ef5832f8c93b1d4637dc98.bindPopup(popup_7cca24214f31b5c23d48f827fc03613a)
+        ;
+
+        
+    
+    
+            circle_marker_09f906d007ef5832f8c93b1d4637dc98.bindTooltip(
+                `<div>
+                     Shiraz (106)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_91327beaf306b4a9f215a83648cf26e5 = L.circleMarker(
+                [32.6707877, 51.6650002],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.46291201783626, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_cc019e55f0385a20ea74dc16453e0102 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_97a0609406abf3c08bf3a841dfbca200 = $(`<div id="html_97a0609406abf3c08bf3a841dfbca200" style="width: 100.0%; height: 100.0%;">     <b>Isfahan</b><br>     Region: Iran<br>     <b>29</b> manuscripts produced here     </div>`)[0];
+                popup_cc019e55f0385a20ea74dc16453e0102.setContent(html_97a0609406abf3c08bf3a841dfbca200);
+            
+        
+
+        circle_marker_91327beaf306b4a9f215a83648cf26e5.bindPopup(popup_cc019e55f0385a20ea74dc16453e0102)
+        ;
+
+        
+    
+    
+            circle_marker_91327beaf306b4a9f215a83648cf26e5.bindTooltip(
+                `<div>
+                     Isfahan (29)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_da367c47d1f3b364d5c79fb75207c56d = L.circleMarker(
+                [26.2644203, 71.6027498],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.307764064044152, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_1aa96096c2b1d0e963296d049faef60c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c19e4f05a4c407307deef23c3c057a14 = $(`<div id="html_c19e4f05a4c407307deef23c3c057a14" style="width: 100.0%; height: 100.0%;">     <b>Kashmir</b><br>     Region: India<br>     <b>17</b> manuscripts produced here     </div>`)[0];
+                popup_1aa96096c2b1d0e963296d049faef60c.setContent(html_c19e4f05a4c407307deef23c3c057a14);
+            
+        
+
+        circle_marker_da367c47d1f3b364d5c79fb75207c56d.bindPopup(popup_1aa96096c2b1d0e963296d049faef60c)
+        ;
+
+        
+    
+    
+            circle_marker_da367c47d1f3b364d5c79fb75207c56d.bindTooltip(
+                `<div>
+                     Kashmir (17)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eea4f7a5be330e544db075177c435792 = L.circleMarker(
+                [33.3061701, 44.3872213],
+                {"bubblingMouseEvents": true, "color": "#9bbb59", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9bbb59", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_bde41783afbb0aacf71958ed1df39dc2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_192035ccd97a5f627db588a7c20608bf = $(`<div id="html_192035ccd97a5f627db588a7c20608bf" style="width: 100.0%; height: 100.0%;">     <b>Baghdad</b><br>     Region: Iraq/Iran borderlands<br>     <b>16</b> manuscripts produced here     </div>`)[0];
+                popup_bde41783afbb0aacf71958ed1df39dc2.setContent(html_192035ccd97a5f627db588a7c20608bf);
+            
+        
+
+        circle_marker_eea4f7a5be330e544db075177c435792.bindPopup(popup_bde41783afbb0aacf71958ed1df39dc2)
+        ;
+
+        
+    
+    
+            circle_marker_eea4f7a5be330e544db075177c435792.bindTooltip(
+                `<div>
+                     Baghdad (16)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dca513c8afa8fc6f7cc4e824c524331c = L.circleMarker(
+                [38.0738612, 46.2978789],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.682458365518542, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_35b3be9f03b854406e054fbfc96fbc09 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b7c92f79263546878c2c5074f6d423e3 = $(`<div id="html_b7c92f79263546878c2c5074f6d423e3" style="width: 100.0%; height: 100.0%;">     <b>Tabriz</b><br>     Region: Iran<br>     <b>15</b> manuscripts produced here     </div>`)[0];
+                popup_35b3be9f03b854406e054fbfc96fbc09.setContent(html_b7c92f79263546878c2c5074f6d423e3);
+            
+        
+
+        circle_marker_dca513c8afa8fc6f7cc4e824c524331c.bindPopup(popup_35b3be9f03b854406e054fbfc96fbc09)
+        ;
+
+        
+    
+    
+            circle_marker_dca513c8afa8fc6f7cc4e824c524331c.bindTooltip(
+                `<div>
+                     Tabriz (15)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_49b85f55e2ab36891d8ce273a25b189c = L.circleMarker(
+                [36.0156291, 49.8398161],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.013878188659973, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_3b65c38f7c0974581941663b4219520c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_753aa73d17513ecf17d54857eb03cdf1 = $(`<div id="html_753aa73d17513ecf17d54857eb03cdf1" style="width: 100.0%; height: 100.0%;">     <b>Qazvin</b><br>     Region: Iran<br>     <b>13</b> manuscripts produced here     </div>`)[0];
+                popup_3b65c38f7c0974581941663b4219520c.setContent(html_753aa73d17513ecf17d54857eb03cdf1);
+            
+        
+
+        circle_marker_49b85f55e2ab36891d8ce273a25b189c.bindPopup(popup_3b65c38f7c0974581941663b4219520c)
+        ;
+
+        
+    
+    
+            circle_marker_49b85f55e2ab36891d8ce273a25b189c.bindTooltip(
+                `<div>
+                     Qazvin (13)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f2b3559ed2bd4eb72f1c6e9eee71a543 = L.circleMarker(
+                [34.3491443, 62.2163252],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.071067811865476, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_cadb1275bb52d3ea31fcffad69c2f0c5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_56c42ce94e2d5f9c366eaecae9d5c020 = $(`<div id="html_56c42ce94e2d5f9c366eaecae9d5c020" style="width: 100.0%; height: 100.0%;">     <b>Herat</b><br>     Region: Iran<br>     <b>8</b> manuscripts produced here     </div>`)[0];
+                popup_cadb1275bb52d3ea31fcffad69c2f0c5.setContent(html_56c42ce94e2d5f9c366eaecae9d5c020);
+            
+        
+
+        circle_marker_f2b3559ed2bd4eb72f1c6e9eee71a543.bindPopup(popup_cadb1275bb52d3ea31fcffad69c2f0c5)
+        ;
+
+        
+    
+    
+            circle_marker_f2b3559ed2bd4eb72f1c6e9eee71a543.bindTooltip(
+                `<div>
+                     Herat (8)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_94ea67e3dfdfe90b7c245ca1f832375c = L.circleMarker(
+                [38.2590528, 48.2893709],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.123724356957945, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_ba2420a8adb294faf834080c9db03e7b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1eb27ff16cb3d8c71b703feb72670306 = $(`<div id="html_1eb27ff16cb3d8c71b703feb72670306" style="width: 100.0%; height: 100.0%;">     <b>Astarabad</b><br>     Region: Iran<br>     <b>6</b> manuscripts produced here     </div>`)[0];
+                popup_ba2420a8adb294faf834080c9db03e7b.setContent(html_1eb27ff16cb3d8c71b703feb72670306);
+            
+        
+
+        circle_marker_94ea67e3dfdfe90b7c245ca1f832375c.bindPopup(popup_ba2420a8adb294faf834080c9db03e7b)
+        ;
+
+        
+    
+    
+            circle_marker_94ea67e3dfdfe90b7c245ca1f832375c.bindTooltip(
+                `<div>
+                     Astarabad (6)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_28cb46affafa4274ff67fc4fc04b7da4 = L.circleMarker(
+                [39.6550017, 66.9756954],
+                {"bubblingMouseEvents": true, "color": "#8064a2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8064a2", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.123724356957945, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_2002add8ccb2e92d3b822c7dd0725c67 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_71782124fb50ff27bf0f264fc2e20e4a = $(`<div id="html_71782124fb50ff27bf0f264fc2e20e4a" style="width: 100.0%; height: 100.0%;">     <b>Samarqand</b><br>     Region: Central Asia<br>     <b>6</b> manuscripts produced here     </div>`)[0];
+                popup_2002add8ccb2e92d3b822c7dd0725c67.setContent(html_71782124fb50ff27bf0f264fc2e20e4a);
+            
+        
+
+        circle_marker_28cb46affafa4274ff67fc4fc04b7da4.bindPopup(popup_2002add8ccb2e92d3b822c7dd0725c67)
+        ;
+
+        
+    
+    
+            circle_marker_28cb46affafa4274ff67fc4fc04b7da4.bindTooltip(
+                `<div>
+                     Samarqand (6)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_233d6af4c58e9522723c327ea882ae57 = L.circleMarker(
+                [31.5656822, 74.3141829],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.123724356957945, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_08198c7673ed7ab8841f93214aaceb15 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5429a34cce43b63ab4feaedf1b731d6c = $(`<div id="html_5429a34cce43b63ab4feaedf1b731d6c" style="width: 100.0%; height: 100.0%;">     <b>Lahore</b><br>     Region: India<br>     <b>6</b> manuscripts produced here     </div>`)[0];
+                popup_08198c7673ed7ab8841f93214aaceb15.setContent(html_5429a34cce43b63ab4feaedf1b731d6c);
+            
+        
+
+        circle_marker_233d6af4c58e9522723c327ea882ae57.bindPopup(popup_08198c7673ed7ab8841f93214aaceb15)
+        ;
+
+        
+    
+    
+            circle_marker_233d6af4c58e9522723c327ea882ae57.bindTooltip(
+                `<div>
+                     Lahore (6)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_17f8e9877486706a292346976e62dcd3 = L.circleMarker(
+                [37.2060727, 50.0028774],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.590169943749475, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_54b82e92001e4531aa0c5170e597dea8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fc51d47d0cda9436cdd44f973ea34e1b = $(`<div id="html_fc51d47d0cda9436cdd44f973ea34e1b" style="width: 100.0%; height: 100.0%;">     <b>Lahijan</b><br>     Region: Iran<br>     <b>5</b> manuscripts produced here     </div>`)[0];
+                popup_54b82e92001e4531aa0c5170e597dea8.setContent(html_fc51d47d0cda9436cdd44f973ea34e1b);
+            
+        
+
+        circle_marker_17f8e9877486706a292346976e62dcd3.bindPopup(popup_54b82e92001e4531aa0c5170e597dea8)
+        ;
+
+        
+    
+    
+            circle_marker_17f8e9877486706a292346976e62dcd3.bindTooltip(
+                `<div>
+                     Lahijan (5)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0615a1f5f68d539e4598503fc8e954ee = L.circleMarker(
+                [39.7759835, 64.415153],
+                {"bubblingMouseEvents": true, "color": "#8064a2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8064a2", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_4887068d305279c1e10bf1fd34b96a92 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8286cb2984c277906ee06bc3b010838b = $(`<div id="html_8286cb2984c277906ee06bc3b010838b" style="width: 100.0%; height: 100.0%;">     <b>Bukhara</b><br>     Region: Central Asia<br>     <b>4</b> manuscripts produced here     </div>`)[0];
+                popup_4887068d305279c1e10bf1fd34b96a92.setContent(html_8286cb2984c277906ee06bc3b010838b);
+            
+        
+
+        circle_marker_0615a1f5f68d539e4598503fc8e954ee.bindPopup(popup_4887068d305279c1e10bf1fd34b96a92)
+        ;
+
+        
+    
+    
+            circle_marker_0615a1f5f68d539e4598503fc8e954ee.bindTooltip(
+                `<div>
+                     Bukhara (4)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb3ae0341409349f7e089e405eedec41 = L.circleMarker(
+                [6.1096003, 102.2393256],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.535533905932738, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_56b5ffff0d7e67157d01b8d543331f1e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_25c45ba4bdcfdd804c974f37b657cc2a = $(`<div id="html_25c45ba4bdcfdd804c974f37b657cc2a" style="width: 100.0%; height: 100.0%;">     <b>Khurasan</b><br>     Region: Iran<br>     <b>2</b> manuscripts produced here     </div>`)[0];
+                popup_56b5ffff0d7e67157d01b8d543331f1e.setContent(html_25c45ba4bdcfdd804c974f37b657cc2a);
+            
+        
+
+        circle_marker_bb3ae0341409349f7e089e405eedec41.bindPopup(popup_56b5ffff0d7e67157d01b8d543331f1e)
+        ;
+
+        
+    
+    
+            circle_marker_bb3ae0341409349f7e089e405eedec41.bindTooltip(
+                `<div>
+                     Khurasan (2)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84de7b596a431e236305141897c6d6eb = L.circleMarker(
+                [28.6138954, 77.2090057],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.535533905932738, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_24c785ff45c832cda701b8b3f4cb842f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_92ee2c20e5d5d62718e8b04c918854f9 = $(`<div id="html_92ee2c20e5d5d62718e8b04c918854f9" style="width: 100.0%; height: 100.0%;">     <b>Delhi</b><br>     Region: India<br>     <b>2</b> manuscripts produced here     </div>`)[0];
+                popup_24c785ff45c832cda701b8b3f4cb842f.setContent(html_92ee2c20e5d5d62718e8b04c918854f9);
+            
+        
+
+        circle_marker_84de7b596a431e236305141897c6d6eb.bindPopup(popup_24c785ff45c832cda701b8b3f4cb842f)
+        ;
+
+        
+    
+    
+            circle_marker_84de7b596a431e236305141897c6d6eb.bindTooltip(
+                `<div>
+                     Delhi (2)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_11184e1a5b7f2d73fede386c08a9f197 = L.circleMarker(
+                [18.6666667, 78.0],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.535533905932738, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_d1776353512b9ead5dc585c72ade81ab = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bd6678e16c6b7d700b16e462834f0aa0 = $(`<div id="html_bd6678e16c6b7d700b16e462834f0aa0" style="width: 100.0%; height: 100.0%;">     <b>Deccan</b><br>     Region: India<br>     <b>2</b> manuscripts produced here     </div>`)[0];
+                popup_d1776353512b9ead5dc585c72ade81ab.setContent(html_bd6678e16c6b7d700b16e462834f0aa0);
+            
+        
+
+        circle_marker_11184e1a5b7f2d73fede386c08a9f197.bindPopup(popup_d1776353512b9ead5dc585c72ade81ab)
+        ;
+
+        
+    
+    
+            circle_marker_11184e1a5b7f2d73fede386c08a9f197.bindTooltip(
+                `<div>
+                     Deccan (2)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_629535fbe8b45ecd48572890bed570f5 = L.circleMarker(
+                [22.3850051, 71.745261],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_437ed033f6510af75161f1dce84daaf0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a12e9bbc284479ad14c85f1a976bd14d = $(`<div id="html_a12e9bbc284479ad14c85f1a976bd14d" style="width: 100.0%; height: 100.0%;">     <b>Gujarat</b><br>     Region: India<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_437ed033f6510af75161f1dce84daaf0.setContent(html_a12e9bbc284479ad14c85f1a976bd14d);
+            
+        
+
+        circle_marker_629535fbe8b45ecd48572890bed570f5.bindPopup(popup_437ed033f6510af75161f1dce84daaf0)
+        ;
+
+        
+    
+    
+            circle_marker_629535fbe8b45ecd48572890bed570f5.bindTooltip(
+                `<div>
+                     Gujarat (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3523010e52355395bd1f3831d597f43c = L.circleMarker(
+                [32.0768665, 76.2985872],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_05efd38874573f133fe1a2f582ac738d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b667273f210762df122df0897b57b0b7 = $(`<div id="html_b667273f210762df122df0897b57b0b7" style="width: 100.0%; height: 100.0%;">     <b>Kangra</b><br>     Region: India<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_05efd38874573f133fe1a2f582ac738d.setContent(html_b667273f210762df122df0897b57b0b7);
+            
+        
+
+        circle_marker_3523010e52355395bd1f3831d597f43c.bindPopup(popup_05efd38874573f133fe1a2f582ac738d)
+        ;
+
+        
+    
+    
+            circle_marker_3523010e52355395bd1f3831d597f43c.bindTooltip(
+                `<div>
+                     Kangra (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_de5a8bd846cf2990f2d4b2ed06e87d8a = L.circleMarker(
+                [33.5448968, 68.4132108],
+                {"bubblingMouseEvents": true, "color": "#8064a2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8064a2", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_25595d8c46e989be8f7f3654cae03b88 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cc0cc76a32a7449cd9fd4448df424b74 = $(`<div id="html_cc0cc76a32a7449cd9fd4448df424b74" style="width: 100.0%; height: 100.0%;">     <b>Ghazni</b><br>     Region: Central Asia<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_25595d8c46e989be8f7f3654cae03b88.setContent(html_cc0cc76a32a7449cd9fd4448df424b74);
+            
+        
+
+        circle_marker_de5a8bd846cf2990f2d4b2ed06e87d8a.bindPopup(popup_25595d8c46e989be8f7f3654cae03b88)
+        ;
+
+        
+    
+    
+            circle_marker_de5a8bd846cf2990f2d4b2ed06e87d8a.bindTooltip(
+                `<div>
+                     Ghazni (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4f0c72afd8fb99ee10c6922618c195c5 = L.circleMarker(
+                [36.2974945, 59.6059232],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_5538298bddca42df5626f67ccf7164a3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3f16bd33da4911075c228cb5c30264ba = $(`<div id="html_3f16bd33da4911075c228cb5c30264ba" style="width: 100.0%; height: 100.0%;">     <b>Mashhad</b><br>     Region: Iran<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_5538298bddca42df5626f67ccf7164a3.setContent(html_3f16bd33da4911075c228cb5c30264ba);
+            
+        
+
+        circle_marker_4f0c72afd8fb99ee10c6922618c195c5.bindPopup(popup_5538298bddca42df5626f67ccf7164a3)
+        ;
+
+        
+    
+    
+            circle_marker_4f0c72afd8fb99ee10c6922618c195c5.bindTooltip(
+                `<div>
+                     Mashhad (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2b7c4457a2ce1d1dda4b356cff081bba = L.circleMarker(
+                [19.054999, 72.8692035],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_892dd564a262323c8c4b0bc6f4966240 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_702185bdf1093c0e2e485573063cdb0d = $(`<div id="html_702185bdf1093c0e2e485573063cdb0d" style="width: 100.0%; height: 100.0%;">     <b>Bombay</b><br>     Region: India<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_892dd564a262323c8c4b0bc6f4966240.setContent(html_702185bdf1093c0e2e485573063cdb0d);
+            
+        
+
+        circle_marker_2b7c4457a2ce1d1dda4b356cff081bba.bindPopup(popup_892dd564a262323c8c4b0bc6f4966240)
+        ;
+
+        
+    
+    
+            circle_marker_2b7c4457a2ce1d1dda4b356cff081bba.bindTooltip(
+                `<div>
+                     Bombay (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5b27231bd0e344ab9310c7a05fcf1eb = L.circleMarker(
+                [18.7935679, 80.815939],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_438be17453d8fd0289b5f9c22565ce4f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_baf64aa4bcf7b69f4961220c13c1a537 = $(`<div id="html_baf64aa4bcf7b69f4961220c13c1a537" style="width: 100.0%; height: 100.0%;">     <b>Bijapur</b><br>     Region: India<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_438be17453d8fd0289b5f9c22565ce4f.setContent(html_baf64aa4bcf7b69f4961220c13c1a537);
+            
+        
+
+        circle_marker_e5b27231bd0e344ab9310c7a05fcf1eb.bindPopup(popup_438be17453d8fd0289b5f9c22565ce4f)
+        ;
+
+        
+    
+    
+            circle_marker_e5b27231bd0e344ab9310c7a05fcf1eb.bindTooltip(
+                `<div>
+                     Bijapur (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a3a2d75861ad5d0bf61737eded83c23d = L.circleMarker(
+                [32.4935378, 74.5411575],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_f3f2a71e1deb1b9ef6320a0bd2ad147f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b4ea6af5422d8f7c3acb674256e0bacc = $(`<div id="html_b4ea6af5422d8f7c3acb674256e0bacc" style="width: 100.0%; height: 100.0%;">     <b>Sialkot</b><br>     Region: India<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_f3f2a71e1deb1b9ef6320a0bd2ad147f.setContent(html_b4ea6af5422d8f7c3acb674256e0bacc);
+            
+        
+
+        circle_marker_a3a2d75861ad5d0bf61737eded83c23d.bindPopup(popup_f3f2a71e1deb1b9ef6320a0bd2ad147f)
+        ;
+
+        
+    
+    
+            circle_marker_a3a2d75861ad5d0bf61737eded83c23d.bindTooltip(
+                `<div>
+                     Sialkot (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a247911402c9af21fb3bed8e9f6e8772 = L.circleMarker(
+                [23.0215374, 72.5800568],
+                {"bubblingMouseEvents": true, "color": "#c0504d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c0504d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_8202f3629b2b18b58589713dc92b852c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_45d6006030a2ba06ea96692f103e85a0 = $(`<div id="html_45d6006030a2ba06ea96692f103e85a0" style="width: 100.0%; height: 100.0%;">     <b>Ahmadabad</b><br>     Region: India<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_8202f3629b2b18b58589713dc92b852c.setContent(html_45d6006030a2ba06ea96692f103e85a0);
+            
+        
+
+        circle_marker_a247911402c9af21fb3bed8e9f6e8772.bindPopup(popup_8202f3629b2b18b58589713dc92b852c)
+        ;
+
+        
+    
+    
+            circle_marker_a247911402c9af21fb3bed8e9f6e8772.bindTooltip(
+                `<div>
+                     Ahmadabad (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b12bfb423d64f2cfddb2e1b19770a81 = L.circleMarker(
+                [35.6892523, 51.3896004],
+                {"bubblingMouseEvents": true, "color": "#1f4e79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e79", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_ed484669455c3e617bba5c7722637791);
+        
+    
+        var popup_b9d8a63efebc2202d83b48ccebfddbc0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_498adb744c1ffefcd6c54ae93b5747f5 = $(`<div id="html_498adb744c1ffefcd6c54ae93b5747f5" style="width: 100.0%; height: 100.0%;">     <b>Tehran</b><br>     Region: Iran<br>     <b>1</b> manuscripts produced here     </div>`)[0];
+                popup_b9d8a63efebc2202d83b48ccebfddbc0.setContent(html_498adb744c1ffefcd6c54ae93b5747f5);
+            
+        
+
+        circle_marker_7b12bfb423d64f2cfddb2e1b19770a81.bindPopup(popup_b9d8a63efebc2202d83b48ccebfddbc0)
+        ;
+
+        
+    
+    
+            circle_marker_7b12bfb423d64f2cfddb2e1b19770a81.bindTooltip(
+                `<div>
+                     Tehran (1)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
